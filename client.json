@@ -1,5 +1,5 @@
 {
-  "client_id": "PLACEHOLDER",
+  "client_id": "https://cdn.jsdelivr.net/gh/kuda776/loops-cimd-probe@main/client.json",
   "client_name": "loops-cimd-probe",
   "redirect_uris": ["https://example.com/cb"],
   "grant_types": ["authorization_code"],
